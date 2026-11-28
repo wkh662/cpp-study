@@ -1,0 +1,8 @@
+﻿output/
+*.exe
+*.obj
+*.o
+*.out
+.vscode/
+Thumbs.db
+.DS_Store
