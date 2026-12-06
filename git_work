@@ -1,3 +1,4 @@
 git add .
 git commit -m "这次改了什么的说明"
 git push
+Ctrl+~唤出控制台
